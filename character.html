@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <title>캐릭터 상세</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- 헤더 -->
+  <header id="site-header">
+    <h1 id="site-title">📚 My Chat Archive</h1>
+    <p id="site-desc">AI와의 대화 · 롤플레이 로그 보관소</p>
+  </header>
+
+  <div id="wrapper">
+
+    <!-- 사이드바 -->
+    <aside id="sidebar">
+      <h2 class="sidebar-title">캐릭터</h2>
+      <ul id="character-list">
+        <li class="character-item" data-id="aria">🧝 아리아</li>
+        <li class="character-item" data-id="merlin">🧙 메를린</li>
+      </ul>
+      <button id="add-character-btn">+ 캐릭터 추가</button>
+    </aside>
+
+    <!-- 메인 -->
+    <main id="main-content">
+
+      <!-- 뒤로가기 -->
+      <a href="index.html" id="back-btn">← 돌아가기</a>
+
+      <!-- 상세 헤더 카드 -->
+      <section id="detail-header-card">
+        <div id="detail-avatar"></div>
+        <div id="detail-info">
+          <h2 id="detail-name"></h2>
+          <p id="detail-tag"></p>
+        </div>
+      </section>
+
+      <!-- 상세 본문 -->
+      <div id="detail-body">
+
+        <section class="detail-section">
+          <h3 class="section-title">📋 캐릭터 소개</h3>
+          <p id="detail-desc" class="detail-text"></p>
+        </section>
+
+        <section class="detail-section">
+          <h3 class="section-title">✨ 성격 & 특징</h3>
+          <ul id="detail-traits" class="trait-list"></ul>
+        </section>
+
+        <section class="detail-section">
+          <h3 class="section-title">🤝 관계</h3>
+          <p id="detail-relation" class="detail-text"></p>
+        </section>
+
+      </div>
+    </main>
+  </div>
+
+  <footer id="site-footer">
+    <p>© My Chat Archive · Made with 💜</p>
+  </footer>
+
+  <script src="character.js"></script>
+</body>
+</html>
